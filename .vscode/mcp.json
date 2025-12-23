@@ -1,0 +1,13 @@
+{
+  "servers": {
+    "complex_inputs_mcp": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "/Users/asinha37/code/MCP/mcp-quickstart",
+        "run",
+        "complex_inputs.py"
+      ]
+    }
+  }
+}
